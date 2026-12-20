@@ -1,0 +1,14 @@
+__pycache__/
+models/
+
+/.env
+
+/references/tinker/
+
+/.venv-tinker/
+/runs/
+
+.DS_Store
+/output/
+.venv/
+.ruff_cache/
