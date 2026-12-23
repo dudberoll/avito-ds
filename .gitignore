@@ -10,5 +10,6 @@ models/
 
 .DS_Store
 /output/
+/data/
 .venv/
 .ruff_cache/
